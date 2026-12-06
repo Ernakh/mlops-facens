@@ -6,7 +6,7 @@
 
 Cole o endereço da execução verde na aba **Actions** (a do commit do endpoint):
 
-**Link:**
+**Link:** https://github.com/Ernakh/mlops-facens/actions/runs/47711575383
 
 | Job | Duração |
 |---|---|
